@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/X-@XuaQingshan-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
   </a>
   <img src="https://img.shields.io/badge/Location-Shenzhen%2C%20China-0F172A?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/github/followers/qingshanxua?style=flat-square&color=38BDF8&label=Followers" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Open%20Source-5%20Desktop%20Tools-38BDF8?style=flat-square" alt="5 Desktop Tools" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-10B981?style=flat-square" alt="Open to Collaborate" />
 </p>
 
